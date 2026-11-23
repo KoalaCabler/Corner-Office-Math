@@ -137,6 +137,10 @@
   "0000052988-23-000084": {
    "parserVersion": 2,
    "employees": 60000
+  },
+  "0001628280-26-075495": {
+   "parserVersion": 3,
+   "employees": 2600
   }
  },
  "facts": {
@@ -247,13 +251,19 @@
     "revenue": 11500941000,
     "periodEnd": "2024-09-27",
     "revenueTag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-    "accession": "0001628280-25-053316"
+    "accession": "0001628280-26-075495"
    },
    "2025": {
     "revenue": 12029783000,
     "periodEnd": "2025-09-26",
     "revenueTag": "RevenueFromContractWithCustomerIncludingAssessedTax",
-    "accession": "0001628280-25-053316"
+    "accession": "0001628280-26-075495"
+   },
+   "2026": {
+    "revenue": 15776851000,
+    "periodEnd": "2026-10-02",
+    "revenueTag": "RevenueFromContractWithCustomerIncludingAssessedTax",
+    "accession": "0001628280-26-075495"
    }
   },
   "employeesTagged": {},
@@ -261,6 +271,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0001628280-26-075495",
+    "filingDate": "2026-11-23",
+    "reportDate": "2026-10-02",
+    "url": "https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm"
+   },
    {
     "accession": "0001628280-25-053316",
     "filingDate": "2025-11-20",
