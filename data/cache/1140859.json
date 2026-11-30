@@ -141,6 +141,10 @@
   "0001140859-17-000047": {
    "parserVersion": 2,
    "employees": 20000
+  },
+  "0001140859-26-000044": {
+   "parserVersion": 3,
+   "employees": 55000
   }
  },
  "facts": {
@@ -251,13 +255,19 @@
     "revenue": 293958599000,
     "periodEnd": "2024-09-30",
     "revenueTag": "Revenues",
-    "accession": "0001140859-25-000131"
+    "accession": "0001140859-26-000044"
    },
    "2025": {
     "revenue": 321332819000,
     "periodEnd": "2025-09-30",
     "revenueTag": "Revenues",
-    "accession": "0001140859-25-000131"
+    "accession": "0001140859-26-000044"
+   },
+   "2026": {
+    "revenue": 337397299000,
+    "periodEnd": "2026-09-30",
+    "revenueTag": "Revenues",
+    "accession": "0001140859-26-000044"
    }
   },
   "employeesTagged": {},
@@ -265,6 +275,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0001140859-26-000044",
+    "filingDate": "2026-11-24",
+    "reportDate": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1140859/000114085926000044/cor-20260930.htm"
+   },
    {
     "accession": "0001140859-25-000131",
     "filingDate": "2025-11-25",

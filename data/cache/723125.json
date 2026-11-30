@@ -127,6 +127,22 @@
     "statedYear": 2018,
     "excerpt": "(u) of Regulation S-K, we are providing the ratio of the annual total compensation of our Chief Executive Officer to the annual total compensation of our median employee. | | | | | • | | The annual total compensation of our median employee, excluding our Chief Executive Officer, for fiscal 2018 was $56,540. | | | | | | • | | The annual total compensation of our Chief Executive Officer for fiscal 2018 was $14,241,583. | | | | | | • | | The ratio of the annual total compensation of our Chief Executive Officer to that of our median employee for fiscal 2018 was estimated to be 252 to 1. | The median employee generally is the employee whose annual total compensation is at the midpoint of our employees, ranked in order of their compensation amounts. As permitted by the SEC rules, we used annual"
    }
+  },
+  "0000723125-26-000034": {
+   "parserVersion": 3,
+   "filingDate": "2026-11-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm",
+   "periodEnd": "2026-09-03",
+   "tenK": "0000723125-26-000023",
+   "result": {
+    "ceoPay": 39723944,
+    "medianPay": 105482,
+    "payRatio": 377,
+    "method": "cross-checked",
+    "employees": null,
+    "statedYear": 2026,
+    "excerpt": "| In accordance with Item 402(u) of Regulation S-K, we are providing the ratio of the annual total compensation of our Chief Executive Officer to the annual total compensation of our median compensated employee. • The annual total compensation of our median compensated employee for Fiscal 2026 was $105,482. • The annual total compensation of our Chief Executive Officer for Fiscal 2026 was $39,723,944. • The ratio of the annual total compensation of our Chief Executive Officer to that of our median employee for Fiscal 2026 was estimated to be 377 to 1. The median compensated employee generally is the employee whose annual total compensation is at the midpoint of our employees (excluding our Chief Executive Officer), ranked in order of their compensation amounts. As permitted by the SEC rul"
+   }
   }
  },
  "tenKs": {
@@ -283,7 +299,13 @@
    }
   },
   "employeesTagged": {},
-  "ceoPayPvp": {}
+  "ceoPayPvp": {
+   "2022": 28840809,
+   "2023": 25276953,
+   "2024": 30060126,
+   "2025": 30940146,
+   "2026": 39723944
+  }
  },
  "filings": {
   "tenKs": [

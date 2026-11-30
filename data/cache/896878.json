@@ -127,6 +127,22 @@
     "statedYear": 2018,
     "excerpt": "146 employees located in Israel, and 34 employees located in Singapore, who in the aggregate represented approximately 4% of our 9,381 employees, resulting in an employee population of 9,000. The fiscal 2018 annual total compensation as determined under Item 402 of Regulation S-K for Mr. Smith was $21,071,738, as reported in the Summary Compensation Table of this proxy statement. The fiscal 2018 annual total compensation as determined under Item 402 of Regulation S-K for our median employee was $147,184. The ratio of our CEO's annual total compensation to our median employee's annual total compensation for fiscal year 2018 is 143 to 1. The ratio presented above is a reasonable estimate calculated in a manner consistent with Item 402(u). The SEC's rules for identifying the median employee"
    }
+  },
+  "0000896878-26-000053": {
+   "parserVersion": 3,
+   "filingDate": "2026-11-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm",
+   "periodEnd": "2026-07-31",
+   "tenK": "0000896878-26-000037",
+   "result": {
+    "ceoPay": 36784881,
+    "medianPay": 232335,
+    "payRatio": 158,
+    "method": "cross-checked",
+    "employees": null,
+    "statedYear": 2026,
+    "excerpt": "Employee Stock Purchase Plan. For a description of the material terms of the 2005 Equity Incentive Plan and the Employee Stock Purchase Plan, see Note 11 to the financial statements filed with our Form 10-K for fiscal 2026. CEO Pay Ratio Mr. Goodarzi's annual total compensation for fiscal 2026 was $36,784,881, as reported in the Fiscal Year 2026 Summary Compensation Table of this proxy statement. The fiscal 2026 annual total compensation for our median employee was $232,335 as determined under Item 402(u) of Regulation S-K. The ratio of our CEO's annual total compensation to our median employee's annual total compensation for fiscal 2026 was 158 to 1. In fiscal 2026, we identified our median employee from all full-time, part-time, and seasonal workers (other than the CEO) in the U.S., Can"
+   }
   }
  },
  "tenKs": {
@@ -289,7 +305,13 @@
    }
   },
   "employeesTagged": {},
-  "ceoPayPvp": {}
+  "ceoPayPvp": {
+   "2022": 27174857,
+   "2023": 27305429,
+   "2024": 36572360,
+   "2025": 36845552,
+   "2026": 36784881
+  }
  },
  "filings": {
   "tenKs": [

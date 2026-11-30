@@ -149,6 +149,10 @@
   "0000010795-19-000044": {
    "parserVersion": 2,
    "employees": 70093
+  },
+  "0000010795-26-000039": {
+   "parserVersion": 3,
+   "employees": 62000
   }
  },
  "facts": {
@@ -256,16 +260,22 @@
     "accession": "0000010795-25-000099"
    },
    "2024": {
-    "revenue": 20178000000,
+    "revenue": 16820000000,
     "periodEnd": "2024-09-30",
     "revenueTag": "Revenues",
-    "accession": "0000010795-25-000099"
+    "accession": "0000010795-26-000039"
    },
    "2025": {
-    "revenue": 21840000000,
+    "revenue": 18544000000,
     "periodEnd": "2025-09-30",
     "revenueTag": "Revenues",
-    "accession": "0000010795-25-000099"
+    "accession": "0000010795-26-000039"
+   },
+   "2026": {
+    "revenue": 19457000000,
+    "periodEnd": "2026-09-30",
+    "revenueTag": "Revenues",
+    "accession": "0000010795-26-000039"
    }
   },
   "employeesTagged": {},
@@ -273,6 +283,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0000010795-26-000039",
+    "filingDate": "2026-11-24",
+    "reportDate": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/10795/000001079526000039/bdx-20260930.htm"
+   },
    {
     "accession": "0000010795-25-000099",
     "filingDate": "2025-11-25",

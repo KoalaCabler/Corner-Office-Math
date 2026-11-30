@@ -153,6 +153,10 @@
   "0000720005-17-000089": {
    "parserVersion": 2,
    "employees": 12700
+  },
+  "0000720005-26-000086": {
+   "parserVersion": 3,
+   "employees": 20000
   }
  },
  "facts": {
@@ -257,13 +261,19 @@
     "revenue": 12821000000,
     "periodEnd": "2024-09-30",
     "revenueTag": "RevenuesNetOfInterestExpense",
-    "accession": "0000720005-25-000093"
+    "accession": "0000720005-26-000086"
    },
    "2025": {
     "revenue": 14065000000,
     "periodEnd": "2025-09-30",
     "revenueTag": "RevenuesNetOfInterestExpense",
-    "accession": "0000720005-25-000093"
+    "accession": "0000720005-26-000086"
+   },
+   "2026": {
+    "revenue": 15791000000,
+    "periodEnd": "2026-09-30",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0000720005-26-000086"
    }
   },
   "employeesTagged": {},
@@ -271,6 +281,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0000720005-26-000086",
+    "filingDate": "2026-11-24",
+    "reportDate": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000086/rjf-20260930.htm"
+   },
    {
     "accession": "0000720005-25-000093",
     "filingDate": "2025-11-25",
