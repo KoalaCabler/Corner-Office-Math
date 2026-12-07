@@ -157,6 +157,10 @@
   "0000047217-19-000071": {
    "parserVersion": 2,
    "employees": 56000
+  },
+  "0000047217-26-000057": {
+   "parserVersion": 3,
+   "employees": 50000
   }
  },
  "facts": {
@@ -267,13 +271,19 @@
     "revenue": 53559000000,
     "periodEnd": "2024-10-31",
     "revenueTag": "Revenues",
-    "accession": "0000047217-25-000071"
+    "accession": "0000047217-26-000057"
    },
    "2025": {
     "revenue": 55295000000,
     "periodEnd": "2025-10-31",
     "revenueTag": "Revenues",
-    "accession": "0000047217-25-000071"
+    "accession": "0000047217-26-000057"
+   },
+   "2026": {
+    "revenue": 60527000000,
+    "periodEnd": "2026-10-31",
+    "revenueTag": "Revenues",
+    "accession": "0000047217-26-000057"
    }
   },
   "employeesTagged": {},
@@ -281,6 +291,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0000047217-26-000057",
+    "filingDate": "2026-12-04",
+    "reportDate": "2026-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/47217/000004721726000057/hpq-20261031.htm"
+   },
    {
     "accession": "0000047217-25-000071",
     "filingDate": "2025-12-10",

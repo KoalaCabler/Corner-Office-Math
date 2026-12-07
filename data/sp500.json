@@ -63,15 +63,6 @@
   "cik": 2488
  },
  {
-  "ticker": "AES",
-  "name": "AES Corporation",
-  "sector": "Utilities",
-  "industry": "Independent Power Producers & Energy Traders",
-  "headquarters": "Arlington, Virginia",
-  "dateAdded": "1998-10-02",
-  "cik": 874761
- },
- {
   "ticker": "AFL",
   "name": "Aflac",
   "sector": "Financials",
@@ -556,15 +547,6 @@
   "headquarters": "Richfield, Minnesota",
   "dateAdded": "1999-06-29",
   "cik": 764478
- },
- {
-  "ticker": "TECH",
-  "name": "Bio-Techne",
-  "sector": "Health Care",
-  "industry": "Life Sciences Tools & Services",
-  "headquarters": "Minneapolis , Minnesota",
-  "dateAdded": "2021-08-30",
-  "cik": 842023
  },
  {
   "ticker": "BIIB",
@@ -3546,6 +3528,15 @@
   "cik": 1783879
  },
  {
+  "ticker": "RKT",
+  "name": "Rocket Companies",
+  "sector": "Financials",
+  "industry": "Commercial & Residential Mortgage Finance",
+  "headquarters": "Detroit , Michigan",
+  "dateAdded": "2026-12-04",
+  "cik": 1805284
+ },
+ {
   "ticker": "ROK",
   "name": "Rockwell Automation",
   "sector": "Industrials",
@@ -3670,6 +3661,15 @@
   "headquarters": "Santa Clara, California",
   "dateAdded": "2019-11-21",
   "cik": 1373715
+ },
+ {
+  "ticker": "SN",
+  "name": "SharkNinja",
+  "sector": "Consumer Discretionary",
+  "industry": "Household Appliances",
+  "headquarters": "Needham, Massachusetts",
+  "dateAdded": "2026-12-02",
+  "cik": 1957132
  },
  {
   "ticker": "SHW",

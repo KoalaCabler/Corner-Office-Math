@@ -1,0 +1,192 @@
+{
+ "proxies": {
+  "0001805284-26-000056": {
+   "parserVersion": 3,
+   "filingDate": "2026-04-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528426000056/rkt-20260428.htm",
+   "periodEnd": "2025-12-31",
+   "tenK": "0001628280-26-013283",
+   "result": {
+    "ceoPay": 52899799,
+    "medianPay": 112820,
+    "payRatio": 469,
+    "method": "cross-checked",
+    "employees": 13000,
+    "statedYear": 2025,
+    "excerpt": "ying and calculating the total compensation paid to our median employee and the resulting CEO pay ratio. Pay ratio After applying the methodology described below, we concluded that our median employee in 2025 worked in Rocket Experience at Rocket Mortgage, LLC with 2025 annual total compensation of $112,820 . The median employee's compensation was calculated in the same manner used to calculate Varun's compensation in the 2025 Summary Compensation Table. Varun's annual total compensation was $52,899,799 for purposes of the CEO pay ratio in 2025 , as reported in the 2025 Summary Compensation Table. Based on the described methodology, our 2025 CEO to median employee pay ratio was 469:1. As discussed in our CD&A, during 2025 Varun was granted a one-time special integration award in recognitio"
+   }
+  },
+  "0001805284-25-000071": {
+   "parserVersion": 3,
+   "filingDate": "2025-05-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000071/rkt-20250529.htm",
+   "periodEnd": "2024-12-31",
+   "tenK": "0001805284-25-000010",
+   "result": {
+    "ceoPay": 25887926,
+    "medianPay": 99760,
+    "payRatio": 260,
+    "method": "cross-checked",
+    "employees": 14263,
+    "statedYear": 2024,
+    "excerpt": "or identifying and calculating the total compensation paid to our median employee and the resulting CEO pay ratio. Pay ratio After applying the methodology described below, we concluded that our median employee in 2024 worked in Rocket Experience at Rocket LLC with 2024 annual total compensation of $99,760. The median employee's compensation was calculated in the same manner used to calculate Varun's compensation in the Summary Compensation Table. Varun's annual total compensation was $25,887,926 for purposes of the CEO pay ratio in 2024, as reported in the Summary Compensation Table. Based on the described methodology, our 2024 CEO to median employee pay ratio was 260:1. This information is being provided for compliance purposes only. Neither our Compensation Committee nor management of t"
+   }
+  },
+  "0001104659-24-053020": {
+   "parserVersion": 3,
+   "filingDate": "2024-04-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000110465924053020/tm242634d4_def14a.htm",
+   "periodEnd": "2023-12-31",
+   "tenK": "0001805284-24-000009",
+   "result": {
+    "ceoPay": 5570016,
+    "medianPay": 90236,
+    "payRatio": 62,
+    "method": "cross-checked",
+    "employees": 14700,
+    "statedYear": 2023,
+    "excerpt": "total compensation paid to our median employee and the resulting CEO pay ratio and supplemental CEO pay ratio. PAY RATIO After applying the methodology described below, we concluded that our median employee in 2023 worked in Capital Markets at Rocket Mortgage with 2023 annual total compensation of $90,236. The median employee's compensation was calculated in the same manner used to calculate Varun's compensation in the Summary Compensation Table. Varun's annual total compensation was $5,570,016 for purposes of the CEO pay ratio in 2023, which reflects the amount reported in the Summary Compensation Table on an annualized basis using the methodology further described below. Based on such annualized amount, our 2023 CEO to median employee pay ratio was 62:1. In addition, we believe that a s"
+   }
+  },
+  "0001104659-23-050385": {
+   "parserVersion": 3,
+   "filingDate": "2023-04-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000110465923050385/tm2232727-2_def14a.htm",
+   "periodEnd": "2022-12-31",
+   "tenK": "0001805284-23-000011",
+   "result": {
+    "ceoPay": 9468874,
+    "medianPay": 86476,
+    "payRatio": 109,
+    "method": "cross-checked",
+    "employees": 18500,
+    "statedYear": 2022,
+    "excerpt": "logy for identifying and calculating the total compensation paid to our median employee and the resulting CEO pay ratio. PAY RATIO After applying the methodology described below, we concluded that our median employee in 2022 worked in sales at Rock Connections with 2022 annual total compensation of $86,476. The median employee's compensation was calculated in the same manner used to calculate the CEO's compensation for purposes of the CEO pay ratio. The CEO's annual total compensation was $9,468,874 for 2022, as reported in the Summary Compensation Table. Based on the described methodology, our CEO to median employee pay ratio is 109:1. This information is being provided for compliance purposes only. Neither our Compensation Committee nor management of the Company used the pay ratio in mak"
+   }
+  },
+  "0001104659-22-051239": {
+   "parserVersion": 3,
+   "filingDate": "2022-04-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000110465922051239/tm223593-1_def14a.htm",
+   "periodEnd": "2021-12-31",
+   "tenK": "0001805284-22-000011",
+   "result": {
+    "ceoPay": 1603475,
+    "medianPay": 77800,
+    "payRatio": 21,
+    "method": "cross-checked",
+    "employees": 26544,
+    "statedYear": 2021,
+    "excerpt": "g and calculating the total compensation paid to our median employee and the resulting CEO pay ratio. Pay Ratio After applying the methodology described below, we concluded that our median employee in 2021 worked in operations on the Title Production team at AMROCK with annual total compensation of $77,800. The median employee's compensation was calculated in the same manner used to calculate the CEO's compensation for purposes of the CEO pay ratio. The CEO's annual total compensation was $1,603,475 for 2021, as reported in the Summary Compensation Table. Based on the described methodology, our CEO to median employee pay ratio is 21:1. Our named executive officers received no equity awards in 2021, so the CEO pay ratio for 2021 is significantly lower than we expect it to be in future years"
+   }
+  },
+  "0001104659-21-050266": {
+   "parserVersion": 3,
+   "filingDate": "2021-04-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/1805284/000110465921050266/tm213100-2_def14a.htm",
+   "periodEnd": "2020-12-31",
+   "tenK": "0001805284-21-000010",
+   "result": null
+  }
+ },
+ "tenKs": {
+  "0001805284-21-000010": {
+   "parserVersion": 3,
+   "employees": 24000
+  }
+ },
+ "facts": {
+  "revenue": {
+   "2018": {
+    "revenue": 4209564000,
+    "periodEnd": "2018-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001805284-21-000010"
+   },
+   "2019": {
+    "revenue": 5069102000,
+    "periodEnd": "2019-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001805284-22-000011"
+   },
+   "2020": {
+    "revenue": 15650067000,
+    "periodEnd": "2020-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001805284-23-000011"
+   },
+   "2021": {
+    "revenue": 12914466000,
+    "periodEnd": "2021-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001805284-24-000009"
+   },
+   "2022": {
+    "revenue": 5838493000,
+    "periodEnd": "2022-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001805284-25-000010"
+   },
+   "2023": {
+    "revenue": 3799000000,
+    "periodEnd": "2023-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001628280-26-013283"
+   },
+   "2024": {
+    "revenue": 5101000000,
+    "periodEnd": "2024-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001628280-26-013283"
+   },
+   "2025": {
+    "revenue": 6695000000,
+    "periodEnd": "2025-12-31",
+    "revenueTag": "RevenuesNetOfInterestExpense",
+    "accession": "0001628280-26-013283"
+   }
+  },
+  "employeesTagged": {},
+  "ceoPayPvp": {}
+ },
+ "filings": {
+  "tenKs": [
+   {
+    "accession": "0001628280-26-013283",
+    "filingDate": "2026-03-02",
+    "reportDate": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805284/000162828026013283/rkt-20251231.htm"
+   },
+   {
+    "accession": "0001805284-25-000010",
+    "filingDate": "2025-03-03",
+    "reportDate": "2024-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528425000010/rkt-20241231.htm"
+   },
+   {
+    "accession": "0001805284-24-000009",
+    "filingDate": "2024-02-27",
+    "reportDate": "2023-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528424000009/rkt-20231231.htm"
+   },
+   {
+    "accession": "0001805284-23-000011",
+    "filingDate": "2023-03-01",
+    "reportDate": "2022-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528423000011/rkt-20221231.htm"
+   },
+   {
+    "accession": "0001805284-22-000011",
+    "filingDate": "2022-03-01",
+    "reportDate": "2021-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528422000011/rkt-20211231.htm"
+   },
+   {
+    "accession": "0001805284-21-000010",
+    "filingDate": "2021-03-24",
+    "reportDate": "2020-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1805284/000180528421000010/rkt-20201231.htm"
+   }
+  ]
+ }
+}

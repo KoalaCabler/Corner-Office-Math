@@ -1,0 +1,64 @@
+{
+ "proxies": {
+  "0001957132-26-000022": {
+   "parserVersion": 3,
+   "filingDate": "2026-04-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000022/sharkninja-20260427.htm",
+   "periodEnd": "2025-12-31",
+   "tenK": "0001957132-26-000015",
+   "result": {
+    "ceoPay": 17845830,
+    "medianPay": 94076,
+    "payRatio": 190,
+    "method": "cross-checked",
+    "employees": null,
+    "statedYear": 2025,
+    "excerpt": "cutive Officer) and the annual total compensation of the Company's Chief Executive Officer, in each case, for fiscal year 2025: • The annual total compensation of the median employee (other than the Company's Chief Executive Officer), calculated in accordance with Item 402(c) of Regulation S-K, was $94,076 for fiscal year 2025. 34 • The annual total compensation of the Company's Chief Executive Officer, calculated in accordance with Item 402(c) of Regulation S-K and as reported in the \"-Summary Compensation Table\" in this Proxy Statement, was $17,845,830 for fiscal year 2025. • The ratio of the annual total compensation of the Company's Chief Executive Officer to the annual total compensation of the median employee (other than the Company's Chief Executive Officer) was 190 to 1 for fiscal"
+   }
+  }
+ },
+ "tenKs": {
+  "0001957132-26-000015": {
+   "parserVersion": 3,
+   "employees": 4143
+  }
+ },
+ "facts": {
+  "revenue": {
+   "2023": {
+    "revenue": 4253710000,
+    "periodEnd": "2023-12-31",
+    "revenueTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accession": "0001957132-26-000015"
+   },
+   "2024": {
+    "revenue": 5528639000,
+    "periodEnd": "2024-12-31",
+    "revenueTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accession": "0001957132-26-000015"
+   },
+   "2025": {
+    "revenue": 6399188000,
+    "periodEnd": "2025-12-31",
+    "revenueTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accession": "0001957132-26-000015"
+   }
+  },
+  "employeesTagged": {},
+  "ceoPayPvp": {
+   "2023": 105361975,
+   "2024": 33469277,
+   "2025": 17845830
+  }
+ },
+ "filings": {
+  "tenKs": [
+   {
+    "accession": "0001957132-26-000015",
+    "filingDate": "2026-03-02",
+    "reportDate": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/1957132/000195713226000015/sharkninja-20251231.htm"
+   }
+  ]
+ }
+}
