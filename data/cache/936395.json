@@ -173,6 +173,10 @@
   "0000936395-17-000064": {
    "parserVersion": 2,
    "employees": 5737
+  },
+  "0001628280-26-078523": {
+   "parserVersion": 3,
+   "employees": 9377
   }
  },
  "facts": {
@@ -277,13 +281,19 @@
     "revenue": 4014955000,
     "periodEnd": "2024-11-02",
     "revenueTag": "Revenues",
-    "accession": "0001628280-25-056698"
+    "accession": "0001628280-26-078523"
    },
    "2025": {
     "revenue": 4769507000,
     "periodEnd": "2025-11-01",
     "revenueTag": "Revenues",
-    "accession": "0001628280-25-056698"
+    "accession": "0001628280-26-078523"
+   },
+   "2026": {
+    "revenue": 6466491000,
+    "periodEnd": "2026-10-31",
+    "revenueTag": "Revenues",
+    "accession": "0001628280-26-078523"
    }
   },
   "employeesTagged": {},
@@ -291,6 +301,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0001628280-26-078523",
+    "filingDate": "2026-12-11",
+    "reportDate": "2026-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078523/cien-20261031.htm"
+   },
    {
     "accession": "0001628280-25-056698",
     "filingDate": "2025-12-12",

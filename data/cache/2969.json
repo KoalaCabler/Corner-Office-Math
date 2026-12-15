@@ -111,6 +111,22 @@
     "statedYear": 2018,
     "excerpt": "of our CEO, Seifi Ghasemi as of our fiscal year-end, September 30, 2018. The pay ratio is a reasonable estimate calculated in a manner consistent with SEC rules, using methodologies, reasonable assumptions and adjustments as described below. | ● | | The median employee annual total compensation was $50,802. | | ● | | The annual total compensation of our CEO, as reported in the Summary Compensation Table of this Proxy Statement was $13,941,507. | | ● | | Based on this information, the estimated ratio of annual total compensation of Mr. Ghasemi, our CEO, to the annual total compensation of our median employee was 274 to 1. | | ● | | Our total employee population as of fiscal year-end consisted of approximately 16,300 employees, including 4,500 US employees and 11,800 non-US employees. We emp"
    }
+  },
+  "0001308179-26-000456": {
+   "parserVersion": 3,
+   "filingDate": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/2969/000130817926000456/apd-20261209.htm",
+   "periodEnd": "2026-09-30",
+   "tenK": "0000002969-26-000050",
+   "result": {
+    "ceoPay": 15940424,
+    "medianPay": 89246,
+    "payRatio": 179,
+    "method": "cross-checked",
+    "employees": 19700,
+    "statedYear": 2026,
+    "excerpt": "on of our CEO, Eduardo Menezes as of our fiscal year- end, September 30, 2026. The pay ratio is a reasonable estimate calculated in a manner consistent with SEC rules, using methodologies, reasonable assumptions and adjustments as described below. • The median employee annual total compensation was $89,246. • The annual total compensation of our CEO, as reported in the Summary Compensation Table of this proxy statement was $15,940,424. • Based on this information, the estimated ratio of annual total compensation of Mr. Menezes, our CEO, to the annual total compensation of our median employee was approximately 179 to 1. To identify the median employee from our employee population, we used annual base salary as our consistently applied compensation measure. For hourly employees, annual salar"
+   }
   }
  },
  "tenKs": {

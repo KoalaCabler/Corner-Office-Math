@@ -127,6 +127,22 @@
     "statedYear": 2018,
     "excerpt": "of employer paid non-discriminatory health insurance benefits in the total annual compensation of our median employee and of our CEO to better reflect our employee compensation practices. For the fiscal year ended September 30, 2018: | | |  | | | | The total compensation of our median employee was $92,304. | | | |  | | | | The total compensation of our CEO was $14,886,528. | Accordingly, for fiscal 2018, the ratio of the total compensation of Mr. Auld, our CEO, to the total compensation of the median compensated of all employees (excluding Mr. Auld), was 161 to 1. This pay ratio is a reasonable estimate calculated in a manner consistent with SEC rules based on our payroll and employment records and the methodology described above. Because the SEC rules for identifying the median employee"
    }
+  },
+  "0000882184-26-000195": {
+   "parserVersion": 3,
+   "filingDate": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/882184/000088218426000195/dhi-20261211.htm",
+   "periodEnd": "2026-09-30",
+   "tenK": "0000882184-26-000157",
+   "result": {
+    "ceoPay": 23656866,
+    "medianPay": 136015,
+    "payRatio": 174,
+    "method": "cross-checked",
+    "employees": null,
+    "statedYear": 2026,
+    "excerpt": "ue of employer paid non-discriminatory health insurance benefits in the total annual compensation for both our median employee and Mr. Romanowski to better reflect our employee compensation practices. For the fiscal year ended September 30, 2026 : • The total compensation of our median employee was $136,015 . • The total compensation of Mr. Romanowski was $23,656,866 . For fiscal 2026 , the ratio of Mr. Romanowski's total compensation to the total compensation of the median compensation employee (excluding Mr. Romanowski), was 174 to 1. This pay ratio is a reasonable estimate calculated in a manner consistent with SEC rules based on our payroll and employment records and the methodology described above. Because the SEC rules for identifying the median employee and calculating the pay ratio"
+   }
   }
  },
  "tenKs": {

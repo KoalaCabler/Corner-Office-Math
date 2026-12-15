@@ -127,6 +127,22 @@
     "statedYear": 2018,
     "excerpt": "the full range of benefits considered in determining that employee's identity. Non-U.S. employees' compensation was converted to U.S. dollars using an average exchange-rate based on daily rates for the year to date period. The median employee in the considered population had a total compensation of $38,810. Ratio The CEO's total compensation as shown in the Summary Compensation Table was $7,408,513. Based upon the estimates, assumptions, and methodology described above, the pay ratio calculation is 191:1. Supplemental Ratio Approximately 41% of the \"considered population\" were part-time, seasonal and temporary workers, which significantly impacts the ratio shown above. We believe it is appropriate to present a supplemental calculation using the same methodology as above except that it incl"
    }
+  },
+  "0000909832-26-000176": {
+   "parserVersion": 3,
+   "filingDate": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm",
+   "periodEnd": "2026-08-30",
+   "tenK": "0000909832-26-000093",
+   "result": {
+    "ceoPay": 14915361,
+    "medianPay": 53084,
+    "payRatio": 281,
+    "method": "cross-checked",
+    "employees": 349100,
+    "statedYear": null,
+    "excerpt": "ity compensation, and other measurable benefits considered in determining that employee's identity. Non-U.S. employees' compensation was converted to U.S. dollars using an average exchange-rate for the year to date period. The median employee in the considered population had a total compensation of $53,084. Ratio The CEO's tota l compensation as shown in the Summary Compensation Table was $14,915,361. Based upon the estimates, assumptions, and methodology described above, the pay ratio is 281:1. This ratio may not be comparable to that reported by other companies due to differences in industries, scope of international operations, business models and scale, as well as the differences in estimates, assumptions, and methodologies. Supplemental Ratio Approximately 38% of the \"considered popul"
+   }
   }
  },
  "tenKs": {

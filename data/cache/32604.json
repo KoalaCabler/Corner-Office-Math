@@ -127,6 +127,22 @@
     "statedYear": 2017,
     "excerpt": "roduced a sample of employees who were paid within a 5% range of that median and selected an employee from within that group as our median employee. We determined that the 2018 Summary Compensation Table total compensation and value of nondiscriminatory benefits for our CEO and median employee were $15,619,741 and $36,791, which includes $10,214 in company provided medical and dental benefits for our CEO. Our estimate of the ratio of CEO pay to median worker pay is 425:1. This ratio is a reasonable estimate calculated using a methodology consistent with the SEC rules, as described above. As the SEC rules allow for companies to adopt a wide range of methodologies, to apply country exclusions and to make reasonable estimates and assumptions that reflect their compensation practices to identi"
    }
+  },
+  "0000032604-26-000059": {
+   "parserVersion": 3,
+   "filingDate": "2026-12-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/32604/000003260426000059/emr-20261211.htm",
+   "periodEnd": "2026-09-30",
+   "tenK": "0000032604-26-000054",
+   "result": {
+    "ceoPay": 34049755,
+    "medianPay": 55252,
+    "payRatio": 616,
+    "method": "cross-checked",
+    "employees": 65307,
+    "statedYear": 2026,
+    "excerpt": "of employees within a 5% range of the established median compensation measure, then selected an employee from within that group. We determined that the 2026 Summary Compensation Table total compensation and value of nondiscriminatory medical and dental benefits for our CEO and median employee were $34,049,755, and $55,252 respectively, which includes $25,869 and $9,095 in company-paid benefits, respectively. The estimate of the ratio of CEO pay to median worker pay calculated using a methodology consistent with the SEC rules as described above is 616:1. As the SEC rules allow for companies to adopt a wide range of methodologies, to apply country exclusions and to make reasonable estimates and assumptions that reflect their compensation practices to identify the median employee and calcula"
+   }
   }
  },
  "tenKs": {
@@ -271,7 +287,13 @@
    }
   },
   "employeesTagged": {},
-  "ceoPayPvp": {}
+  "ceoPayPvp": {
+   "2022": 15178106,
+   "2023": 18317194,
+   "2024": 20096283,
+   "2025": 21240262,
+   "2026": 34023886
+  }
  },
  "filings": {
   "tenKs": [

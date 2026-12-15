@@ -127,6 +127,22 @@
     "statedYear": 2018,
     "excerpt": "our last completed fiscal year ended September 30, 2018, the ratio of the median of the annual total compensation of our employees (excluding our CEO) to the annual total compensation of our CEO is set forth in the table below: | | | | | | | | | | | Annual total compensation of our CEO (A) | | | | $ | | 19,493,946 | | | | Median of the annual total compensation of our employees (excluding our CEO) (B) | | | | $ | | 132,483 | | | | Ratio of (A) to (B) | | | | | | 147:1 | | | To identify the median of the annual total compensation of all our employees, as well as to determine the annual total compensation of the median employee, the methodology and the material assumptions, adjustments, and estimates used were as follows (which may differ from those used, and may therefore not be comparab"
    }
+  },
+  "0001308179-26-000453": {
+   "parserVersion": 3,
+   "filingDate": "2026-12-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm",
+   "periodEnd": "2026-09-30",
+   "tenK": "0001403161-26-000134",
+   "result": {
+    "ceoPay": 36721661,
+    "medianPay": 150075,
+    "payRatio": 245,
+    "method": "cross-checked",
+    "employees": null,
+    "statedYear": 2026,
+    "excerpt": "gulation S-K of the Securities Act of 1934, as amended. For our last completed fiscal year ended September 30, 2026, the ratio of the median of the annual total compensation of our employees, excluding our Chief Executive Officer, to the annual total compensation of our Chief Executive Officer, was 245:1. This ratio was calculated using annual total compensation for our Chief Executive Officer of $36,721,661 and annual total compensation of the median employee of $150,075. To identify the median of the annual total compensation of all our employees, as well as to determine the annual total compensation of the median employee, the methodology and the material assumptions, adjustments, and estimates used were as follows (which may differ from those used, and may therefore not be comparable t"
+   }
   }
  },
  "tenKs": {

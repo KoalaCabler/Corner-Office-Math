@@ -173,6 +173,10 @@
   "0000711404-17-000044": {
    "parserVersion": 2,
    "employees": 11800
+  },
+  "0001628280-26-078440": {
+   "parserVersion": 3,
+   "employees": 400
   }
  },
  "facts": {
@@ -277,13 +281,19 @@
     "revenue": 3895400000,
     "periodEnd": "2024-10-31",
     "revenueTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-    "accession": "0001628280-25-055615"
+    "accession": "0001628280-26-078440"
    },
    "2025": {
     "revenue": 4092400000,
     "periodEnd": "2025-10-31",
     "revenueTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-    "accession": "0001628280-25-055615"
+    "accession": "0001628280-26-078440"
+   },
+   "2026": {
+    "revenue": 4246300000,
+    "periodEnd": "2026-10-31",
+    "revenueTag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "accession": "0001628280-26-078440"
    }
   },
   "employeesTagged": {},
@@ -291,6 +301,12 @@
  },
  "filings": {
   "tenKs": [
+   {
+    "accession": "0001628280-26-078440",
+    "filingDate": "2026-12-10",
+    "reportDate": "2026-10-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/711404/000162828026078440/coo-20261031.htm"
+   },
    {
     "accession": "0001628280-25-055615",
     "filingDate": "2025-12-05",

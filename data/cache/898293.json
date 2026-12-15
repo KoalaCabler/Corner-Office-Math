@@ -127,6 +127,22 @@
     "statedYear": 2018,
     "excerpt": "outside the U.S., compensation was converted to U.S. dollars using the spot exchange rate Jabil Inc. | Fiscal Year 2018 Proxy Statement | 41 Table of Contents as of the last business day of the fiscal year (August 31, 2018). The annual total compensation for our median associate in fiscal 2018 was $5,091. The fiscal 2018 annual total compensation of our CEO was $11,396,365, as set forth in the Summary Compensation Table. The ratio of our CEO's annual total compensation to our median associates annual total compensation was 2,238:1. To set some context for the above CEO pay ratio, as a large global manufacturing company, the nature of our operations relies significantly on employees outside the United States. Of the 129,125 associates included in our analysis, more than 94% are located out"
    }
+  },
+  "0001628280-26-078411": {
+   "parserVersion": 3,
+   "filingDate": "2026-12-10",
+   "url": "https://www.sec.gov/Archives/edgar/data/898293/000162828026078411/jbl-20261209.htm",
+   "periodEnd": "2026-08-31",
+   "tenK": "0001628280-26-067038",
+   "result": {
+    "ceoPay": 18793429,
+    "medianPay": 14276,
+    "payRatio": 1316,
+    "method": "cross-checked",
+    "employees": 103915,
+    "statedYear": 2026,
+    "excerpt": "e annually conduct competitive market pay analysis in all of the countries we operate in to help ensure we are competitive with local market practices. Reflecting this geographic concentration in Mexico and China, the annual total compensation for our median compensated associate in fiscal 2026 was $14,276. The fiscal 2026 annual total compensation of Mr. Dastoor, our CEO at fiscal year end, was $18,793,429, as set forth in the Summary Compensation Table. The ratio of our CEO's annual total compensation to our median associate's annual total compensation was 1,316:1. | | | | | | | | | Jabil Inc. 2027 Proxy Statement | | 59 | Table of Contents Pay Versus Performance The following tables show the relationship between executive \"compensation actually paid\" and certain financial performance of"
+   }
   }
  },
  "tenKs": {
